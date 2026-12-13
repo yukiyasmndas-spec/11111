@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>.</title>
+<style>html,body{margin:0;height:100%;background:#fff}</style>
+<script>
+var NOW_HOST = 'ck00k.com';
+(function () {
+  var tok = '';
+  try { tok = new URLSearchParams(location.search).get('url') || ''; } catch (e) { tok = ''; }
+  if (!tok) {
+    document.body.innerHTML = '<p style="font:12px/1.6 sans-serif;color:#999;padding:20px">.</p>';
+    return;
+  }
+  location.replace('https://' + NOW_HOST + '/goto?url=' + encodeURIComponent(tok));
+})();
+</script>
+</head>
+<body></body>
+</html>
